@@ -1,0 +1,15 @@
+# Secrets and local configuration
+.env
+.env.*
+*.token
+
+# Backups and generated outputs
+*backup*.json
+output.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
